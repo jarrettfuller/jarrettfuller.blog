@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "”This very fertile period of architecture discourse”"
+title: "“This very fertile period of architecture discourse”"
 categories:
 - Architecture
 - Criticism
